@@ -1,7 +1,7 @@
-# CodeAlpha Student Management System
+# Student Management System
 
 ## Project Description
-A menu-driven student record management system developed in C as part of the CodeAlpha C Programming Internship.
+A menu-driven student record management system developed in C.
 
 ## Features
 - Add student records
@@ -13,6 +13,3 @@ A menu-driven student record management system developed in C as part of the Cod
 
 ## Language
 C
-
-## Internship
-CodeAlpha C Programming Internship
