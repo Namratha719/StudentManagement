@@ -1,6 +1,4 @@
 /*
- * CodeAlpha C Programming Internship
- * Task 3: Student Management System
  * Menu-driven program using structures + binary file handling.
  * Features: Add, Delete, Update, Search, Display
  */
